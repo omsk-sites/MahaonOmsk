@@ -1396,6 +1396,7 @@ function renderGallery(){
   $('#galGrid').innerHTML = items.map((g)=>{
     const realIndex = GALLERY.indexOf(g);
     return `<button class="gal-item ${g.cls} reveal" data-gal="${realIndex}" aria-label="${g.title}">
+  <img src="photo1.jpg.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(100%)">   
       <span class="gal-item__tag">${g.tag}</span>
     </button>`;
   }).join('');
